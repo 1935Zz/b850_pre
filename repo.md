@@ -59,4 +59,4 @@ CSV文件包含以下字段：
 Help me refactor my golf analyzer into multiple files so it is easier to update certain things and see what goes together. Also, can you help me create a GUI for the data visualization? It should use Tkinter, and there should be a home page that allows users to choose one specific metric to view. Also, within each metric, there should be checkboxes to decide what data you want to see based on the club. For example, if you choose 7 iron and driver, it should just show the graph/data for those clubs.
 
 ## PR链接
-待创建
+https://github.com/1935Zz/b850_pre/pull/1
